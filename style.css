@@ -1,0 +1,175 @@
+body{
+    /*font-family: 'Courier New', Courier, monospace;*/
+    font-family: sans-serif;
+    background: linear-gradient(#ffecbd, #fffff8);
+    background-attachment: fixed;
+    color: rgba(0, 0, 0, 0.745);
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar{
+    width: 20%;
+    background-color: #ffcb5c;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    height: 100vh;
+}
+
+.osbit-logo{
+    height: 25vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid rgba(0,0,0,0.3);
+    background-color: #fcda86;
+}
+
+.osbit-logo img{
+    user-select: none;
+    -webkit-user-drag: none;
+    pointer-events: auto;
+    max-width: 65%;
+    max-height: 80%;
+    object-fit: contain;
+}
+
+.button a{
+    display: block;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 24px 24px;
+    color: rgba(0, 0, 0, 0.745);
+    border-bottom: 1px solid rgba(0,0,0,0.3);
+}
+
+.button a:hover{
+    color: white;
+    background-color: #fffbb177;
+}
+
+
+.isi{
+    width: 75%;
+    margin-left: 20%;
+    padding: 40px 60px;
+}
+
+.JUDUL{
+    color: #463e25;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.JUDUL2{
+    color: #463e25;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.box{
+    width: 100%;
+    background-color: #ffffff;
+    border-collapse: collapse;
+    overflow: hidden;
+}
+
+.box tr{
+    border-bottom: 1px solid #ebb33c;
+}
+
+.box td, .box th {
+    padding: 14px 10px;
+    font-weight: normal;
+}
+
+.box td:first-child{
+    padding-left: 22px;
+}
+
+.box td:last-child{
+    padding-right: 22px;
+}
+
+.box .judul{
+    width: 35%;
+    font-weight: bolder;
+    color: #ffffff;
+    font-size: 22px;
+    background-color: #ebb33c;
+}
+
+.box .biodata{
+    width: 35%;
+    font-weight: bolder;
+    color: #000000;
+}
+
+.box .jdl {
+    width: 240px;
+    vertical-align: top;
+    font-weight: bolder;
+    color: #000000;
+}
+
+
+.paragraf{
+    text-indent: 2em;
+    text-align: justify;
+}
+
+.biodata::after {
+    content: " :";
+}
+
+
+.box .value{
+    color: #000000be;
+    text-align: right;
+}
+
+.foto {
+    user-select: none;
+    -webkit-user-drag: none;
+    pointer-events: auto;
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border:2px solid #32312b;
+    padding: 2px 2px;
+}
+
+.foto_citacita {
+    user-select: none;
+    -webkit-user-drag: none;
+    pointer-events: auto;
+    width: 259px;
+    height: 340px;
+    object-fit: cover;
+}
+
+.foto_hobi {
+    user-select: none;
+    -webkit-user-drag: none;
+    pointer-events: auto;
+    width: 169px;
+    height: 130px;
+    object-fit: cover;
+}
+
+.foto_game {
+    user-select: none;
+    -webkit-user-drag: none;
+    pointer-events: auto;
+    border-radius: 14px;
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+}
